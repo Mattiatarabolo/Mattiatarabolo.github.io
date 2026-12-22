@@ -3,7 +3,6 @@ title: "Bouchaud-Mézard Model"
 summary: "Analysis of the wealth distribution on sparse graphs."
 date: 2026-02-09
 tags: ["Econometrics", "Python", "API"]
-share: false
 ---
 
 The **Bouchaud-Mézard** model is a cornerstone of econophysics. It describes how wealth is accumulated and redistributed in a population of agents interacting on a exchange network.

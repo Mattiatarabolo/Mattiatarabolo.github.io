@@ -4,11 +4,12 @@ Usage: python check_site.py [public_dir]   (default: public)
 
 Fails (exit 1) if:
   - any file in the build, except the callback pages themselves, mentions
-    "bank-callback" (sitemap, feeds, search index, pages...);
+    "bank-callback" (sitemap, feeds, Pagefind search index, pages...);
   - robots.txt mentions it;
   - .well-known/assetlinks.json or a callback page is missing.
 Standard library only.
 """
+import gzip
 import json
 import sys
 from pathlib import Path
@@ -16,6 +17,17 @@ from pathlib import Path
 NEEDLE = b"bank-callback"
 CALLBACK_PAGES = ("bank-callback/index.html", "bank-callback-sandbox/index.html")
 ASSETLINKS = ".well-known/assetlinks.json"
+
+
+def read_text_bytes(path: Path) -> bytes:
+    """File bytes; gzip files (such as Pagefind's search index) are decompressed."""
+    data = path.read_bytes()
+    if data[:2] == b"\x1f\x8b":
+        try:
+            data = gzip.decompress(data)
+        except (OSError, EOFError):
+            pass
+    return data
 
 
 def main() -> int:
@@ -47,7 +59,7 @@ def main() -> int:
     for path in sorted(root.rglob("*")):
         if not path.is_file() or path in allowed or path == robots:
             continue
-        if NEEDLE in path.read_bytes().lower():
+        if NEEDLE in read_text_bytes(path).lower():
             errors.append(f"{path.relative_to(root).as_posix()} mentions bank-callback")
 
     if errors:

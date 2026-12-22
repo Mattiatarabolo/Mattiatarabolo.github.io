@@ -3,3 +3,7 @@ resources/
 .hugo_build.lock
 .DS_Store
 __pycache__/
+node_modules/
+hugo_stats.json
+assets/jsconfig.json
+pagefind/
