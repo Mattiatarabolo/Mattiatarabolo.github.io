@@ -9,14 +9,7 @@ role: Researcher in Statistical Physics
 bio: |
   My research interests include statistical physics, neural networks and biological systems.
 
-affiliations:
-  - name: Politecnico di Torino
-    url: https://www.polito.it/
-
 links:
-  - icon: at-symbol
-    url: /#contact
-    label: Contact
   - icon: academicons/orcid
     url: https://orcid.org/0000-0003-1569-5223
   - icon: academicons/google-scholar

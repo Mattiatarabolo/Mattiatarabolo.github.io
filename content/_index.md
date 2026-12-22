@@ -37,17 +37,4 @@ sections:
           - publications
     design:
       view: citation
-
-  - block: markdown
-    id: contact
-    content:
-      title: Contact
-      text: |-
-        **Email:** m a t t i a [dot] t a r a b o l o [at] g m a i l [dot] c o m
-
-        **Address:** Politecnico di Torino, DISAT, Corso Duca degli Abruzzi 24, 10129 Turin (TO), Italy ([map](https://maps.google.com/?q=Corso+Duca+degli+Abruzzi+24,+10129+Torino))
-
-        **Directions:** Enter DISAT from entrance 1 and take the stairs to office "Sala Dottorandi" on floor 2.
-    design:
-      columns: '1'
 ---
