@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.personal.finance",
+      "sha256_cert_fingerprints": ["3B:DA:25:68:2D:0C:D2:0C:06:B1:CC:5B:37:B8:CA:FB:FE:C4:57:33:8E:63:F9:4A:3D:E3:07:C0:A9:C8:99:08"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.personal.finance.debug",
+      "sha256_cert_fingerprints": ["74:B5:11:B1:38:CC:19:D9:C2:8C:61:E0:3B:8C:B9:A4:9F:91:71:8C:9C:97:6D:A6:BB:D4:E7:11:96:A4:BC:B2"]
+    }
+  }
+]

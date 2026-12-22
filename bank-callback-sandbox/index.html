@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Back to the app</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #F6F7F5; color: #1B1F1D; }
+  main { text-align: center; padding: 24px; max-width: 320px; }
+  a.button { display: inline-block; margin-top: 16px; padding: 14px 24px; border-radius: 24px; background: #1F6F5C; color: #FFFFFF; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <p>Your bank has finished. Return to the app to complete the link.</p>
+  <a class="button" id="back" href="#">Back to the app</a>
+</main>
+<script>
+  // Hands the same query (code and state) to the app, for browsers that didn't open the app by themselves.
+  document.getElementById('back').href =
+    'intent://mattiatarabolo.github.io/bank-callback-sandbox' + location.search + '#Intent;scheme=https;package=com.personal.finance.debug;end';
+</script>
+</body>
+</html>
