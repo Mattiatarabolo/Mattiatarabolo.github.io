@@ -10,10 +10,15 @@
     "pagefind": "pagefind --site public"
   },
   "dependencies": {
-    "@tailwindcss/cli": "^4.1.12",
-    "@tailwindcss/typography": "^0.5.10",
-    "pagefind": "^1.4.0",
-    "preact": "^10.27.2",
-    "tailwindcss": "^4.1.12"
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "pagefind": "^1.6.0",
+    "preact": "^10.29.8",
+    "tailwindcss": "^4.3.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "postcss-selector-parser": "^6.1.5"
+    }
   }
 }

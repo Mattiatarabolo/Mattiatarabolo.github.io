@@ -2,7 +2,7 @@
 
 This repository holds the source of my academic website, https://mattiatarabolo.github.io.
 
-The site is built with [Hugo](https://gohugo.io) and **Hugo Blox Kit** (the successor of Wowchemy), using its "Academic CV" blocks. Hugo Blox gives the site its search (Pagefind), dark/light mode, theme packs and publication lists.
+The site is built with [Hugo](https://gohugo.io) and **Hugo Blox Kit** (the successor of Wowchemy), using its "Academic CV" blocks. Hugo Blox gives the site its search (Pagefind), light/dark mode and publication lists.
 
 You only ever edit Markdown and YAML. **GitHub Actions** builds the site and publishes it whenever you push to `main`. You never commit the built HTML: `public/`, `resources/` and `node_modules/` are ignored.
 
@@ -215,8 +215,10 @@ Raw HTML and `<script>` tags are allowed. The Bouchaud–Mézard page (`content/
 `config/_default/params.yaml` (everything is under `hugoblox:`):
 
 - `identity`: site name and description (used by search engines).
-- `theme.mode`: `system` (follows the visitor's OS), `light` or `dark`; `theme.pack`: colour scheme (`default`, `minimal`, `dracula`, …). Visitors can also switch with the sun/moon and "Theme" buttons.
-- `header.search` / `search.enable`: the search box; `header.theme_toggle`, `header.theme_picker`: the mode and theme buttons.
+- `theme.mode`: the default mode, `light` (`dark` or `system` also work); `theme.pack`: the colour scheme, `minimal` (white, GitHub-blue accents, close to the old Wowchemy site).
+- `typography.pack`: the font, `montserrat`, defined in `data/fonts/montserrat.yaml` (Montserrat everywhere, like the old site). Other packs: `academic`, `geometric`, `humanist`, `system`, ….
+- `header.theme_toggle`: the sun/moon light/dark button (on); `header.theme_picker`: the colour-scheme picker (off, so visitors can't change the colours).
+- `header.search` / `search.enable`: the search box.
 - `analytics.google.measurement_id`: the Google Analytics ID (`G-5MQVMFMQC2`). Set it to `""` to turn analytics off.
 - `content.math.enable`: LaTeX math (KaTeX).
 - `copyright`: the footer notice and licence (CC BY-NC-ND).
