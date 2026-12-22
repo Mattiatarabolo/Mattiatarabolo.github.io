@@ -1,0 +1,82 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Mattia Tarabolo
+  given: Mattia
+  family: Tarabolo
+role: Researcher in Statistical Physics
+bio: |
+  My research interests include statistical physics, neural networks and biological systems.
+
+affiliations:
+  - name: Politecnico di Torino
+    url: https://www.polito.it/
+
+links:
+  - icon: at-symbol
+    url: /#contact
+    label: Contact
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-1569-5223
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=zc2F3G0AAAAJ&hl=en&oi=ao
+  - icon: brands/github
+    url: https://github.com/Mattiatarabolo
+  - icon: academicons/cv
+    url: /media/resume.pdf
+    label: CV
+
+interests:
+  - Statistical Physics
+  - Disordered Systems
+  - Stochastic Processes on Graphs
+  - Inference on Graphs
+  - Random Matrices
+  - Statistical Physics of Neural Networks
+  - Out-of-equilibrium Dynamics
+  - Physics of Complex Systems
+
+# Shown on the home page (short form) and on the CV page (with details).
+education:
+  - degree: PhD in Physics
+    institution: Politecnico di Torino
+    location: Turin, Italy
+    start: 2022-11-01
+    end: 2026-01-29
+    summary: |
+      * Thesis title: "Cavity-Based Approaches to Stochastic Dynamics on Sparse Graphs"
+      * Working on stochastic systems on graphs using statistical physics’ inspired methods.
+      * Member of the Board of the PhD in Physics as PhD students’ representative.
+      * Senior tutor of the Physics I course at Politecnico di Torino (AY 2023/24 and AY 2024/25).
+  - degree: MSc in Physics of Complex Systems
+    institution: Politecnico di Torino
+    location: Turin, Italy
+    start: 2020-09-01
+    end: 2022-10-01
+    summary: |
+      * Mark: 110/110 Cum Laude.
+      * Thesis title: “Bayesian variable selection for environment-dependent phylogenetic models of diversification”.
+      * Admitted to the international track.
+      * Attended the first semester at SISSA and ICTP (Trieste, Italy), the second semester at Politecnico di Torino (Torino, Italy) and the third semester at Sorbonne Université, Université de Paris and Université Paris Saclay (Paris, France).
+      * Course taught entirely in English.
+      * Attended “Winter School on Quantitative Systems Biology: Quantitative Approaches in Ecosystem Ecology” at ICTP.
+      * Attended “Spring College in the Physics of Complex Systems” at ICTP.
+  - degree: MSc in Physics of Complex Systems
+    institution: Université de Paris
+    location: Paris, France
+    start: 2020-09-01
+    end: 2022-07-01
+    summary: |
+      * Mark: 17.6/20, Très Bien.
+      * Thesis title: “Bayesian variable selection for environment-dependent phylogenetic models of diversification”.
+      * Ranked first out of ∼ 60 students in the first semester, with an average of 18.6.
+      * Concluded an internship on Bayesian variable selection within phylogenetic diversification models at Morlon Lab (IBENS).
+  - degree: BSc in Physics
+    institution: Università degli Studi dell’Insubria
+    location: Como, Italy
+    start: 2017-09-01
+    end: 2020-10-01
+    summary: |
+      * Mark: 110/110 cum laude.
+      * Thesis title: “Generation of prime numbers from a random bit stream”.

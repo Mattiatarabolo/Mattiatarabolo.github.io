@@ -1,9 +1,8 @@
 ---
-_build:
+build:
   render: never
 cascade:
-  _build:
-    list: always
+  build:
     render: never
-cms_exclude: true
+    list: always
 ---
