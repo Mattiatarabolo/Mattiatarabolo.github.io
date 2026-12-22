@@ -1,0 +1,28 @@
+# Font pack matching the old Wowchemy "minimal" look: Montserrat everywhere.
+hugoblox:
+  meta:
+    format: "hugoblox-font@1"
+    name: "Montserrat"
+    vendor: "site"
+    version: "1.0.0"
+    license: "MIT"
+    description: "Montserrat for headings and body, as on the old site"
+
+  families:
+    heading: "Montserrat"
+    body: "Montserrat"
+    code: "JetBrains Mono"
+
+  weights:
+    heading: [600, 700]
+    body: [400, 500, 700]
+    code: [400]
+
+  leading:
+    heading: 1.2
+    body: 1.65
+    code: 1.5
+
+  tracking:
+    heading: "0"
+    body: "0"
