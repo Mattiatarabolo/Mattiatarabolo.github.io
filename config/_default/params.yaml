@@ -41,8 +41,12 @@ hugoblox:
       secondary: ""
       neutral: "" # Affects gray utilities (text-gray-*, bg-gray-*)
     # Optional: Mode-specific color overrides
-    colors_light: {}
-    colors_dark: {}
+    # Minimal palette: one accent colour. Secondary = primary, so buttons
+    # such as "Download CV" are solid blue instead of a blue-to-green gradient.
+    colors_light:
+      secondary: "#0969da"
+    colors_dark:
+      secondary: "#58a6ff"
     # Optional: Semantic surface color overrides
     surfaces:
       background: ""
