@@ -64,6 +64,8 @@ jobs:
         if: github.event_name != 'pull_request'
         with:
           path: public
+          # v4+ drops dot-folders by default; .well-known/assetlinks.json must ship.
+          include-hidden-files: true
 
   deploy:
     if: github.event_name != 'pull_request'
@@ -75,3 +77,14 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Check the live Android asset links file
+        run: |
+          url="${{ steps.deployment.outputs.page_url }}.well-known/assetlinks.json"
+          for i in 1 2 3 4 5 6; do
+            code=$(curl -s -o assetlinks.json -w '%{http_code} %{content_type}' "$url?run=${{ github.run_id }}")
+            echo "$code"
+            case "$code" in "200 application/json"*) python3 -m json.tool assetlinks.json > /dev/null && exit 0;; esac
+            sleep 20
+          done
+          echo "::error::$url is not served as JSON"; exit 1
